@@ -1,0 +1,21 @@
+/* Readability and a simple, sequential module layout. */
+.workspace{display:flex;flex-direction:column;align-items:center;gap:18px}
+.workspace>.card{width:100%;max-width:900px}
+.card{padding:22px}
+body{font-size:16px;line-height:1.6}
+.topbar nav{gap:8px}
+.topbar nav a{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border:1px solid #263848;border-radius:6px;font-size:13px;white-space:nowrap}
+.topbar nav a b{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#123629;color:var(--green);font:600 12px var(--sans)}
+.topbar nav a:hover{border-color:#398c6c;background:#10251f}
+.hero>p{font-size:16px}
+.description{font-size:14px}
+.card label{font-size:13px}
+.helper,.small-copy{font-size:12px}
+.button{font-size:12px;padding:9px 13px}
+.result h3{font-size:14px}
+.result p{font-size:13px}
+.mini-grid b,.trust-note b{font-size:12px}
+.mini-grid p,.trust-note p,.learn-grid p,.note p{font-size:12px}
+.learn-grid h3{font-size:13px}
+@media(max-width:900px){.workspace{max-width:760px}.topbar nav{gap:5px}.topbar nav a{font-size:12px;padding:6px 8px}}
+@media(max-width:680px){.workspace{padding:0 12px}.workspace>.card{max-width:100%}.card{padding:17px}.topbar nav{overflow-x:auto;flex-wrap:nowrap}.topbar nav a{font-size:12px}.hero>p{font-size:14px}}
